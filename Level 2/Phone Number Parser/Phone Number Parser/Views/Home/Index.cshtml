@@ -1,0 +1,239 @@
+﻿@{
+    ViewData["Title"] = "Phone Parser";
+}
+
+@section Styles {
+    <style>
+        .parser-wrapper {
+            max-width: 500px;
+            margin: 3rem auto;
+        }
+
+        .parser-subtitle {
+            font-size: 13px;
+            color: #6b7280;
+            margin: 0 0 1.25rem;
+        }
+
+        .drop-zone {
+            border: 1.5px dashed #d1d5db;
+            border-radius: 12px;
+            background: #f9fafb;
+            padding: 2.5rem 2rem;
+            text-align: center;
+            cursor: pointer;
+            transition: border-color 0.15s, background 0.15s;
+            color: #9ca3af;
+            user-select: none;
+        }
+
+            .drop-zone:hover, .drop-zone.drag-over {
+                border-color: #6366f1;
+                background: #eef2ff;
+                color: #6366f1;
+            }
+
+        .drop-title {
+            font-size: 14px;
+            font-weight: 500;
+            color: #111827;
+            margin: 12px 0 4px;
+        }
+
+        .drop-hint {
+            font-size: 12px;
+            color: #9ca3af;
+            margin: 0;
+        }
+
+        .file-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #fff;
+            border: 0.5px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 6px 12px;
+            font-size: 13px;
+            color: #111827;
+            margin-top: 1rem;
+        }
+
+        .remove-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            line-height: 1;
+            color: #9ca3af;
+            padding: 0;
+        }
+
+            .remove-btn:hover {
+                color: #374151;
+            }
+
+        .info-strip {
+            display: flex;
+            gap: 12px;
+            margin-top: 1.25rem;
+        }
+
+        .info-card {
+            flex: 1;
+            background: #f9fafb;
+            border: 0.5px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 0.75rem 1rem;
+        }
+
+        .info-label {
+            font-size: 12px;
+            color: #6b7280;
+            margin: 0 0 2px;
+        }
+
+        .info-val {
+            font-size: 20px;
+            font-weight: 500;
+            color: #111827;
+            margin: 0;
+        }
+
+        .parse-btn {
+            width: 100%;
+            padding: 10px;
+            font-size: 15px;
+            font-weight: 500;
+            background: #fff;
+            color: #111827;
+            border: 0.5px solid #d1d5db;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 1.25rem;
+            transition: background 0.12s, border-color 0.12s;
+        }
+
+            .parse-btn:disabled {
+                opacity: 0.4;
+                cursor: not-allowed;
+            }
+
+            .parse-btn:not(:disabled):hover {
+                background: #f3f4f6;
+                border-color: #9ca3af;
+            }
+
+            .parse-btn:not(:disabled):active {
+                transform: scale(0.99);
+            }
+
+        .format-hint {
+            font-size: 12px;
+            color: #9ca3af;
+            text-align: center;
+            margin-top: 1rem;
+            margin-bottom: 0;
+        }
+    </style>
+}
+
+<div class="parser-wrapper">
+    <p class="parser-subtitle">
+        Upload a <code>.txt</code> file with one phone number per line.
+        Jordanian numbers in any format are accepted.
+    </p>
+
+    <div class="drop-zone" id="dropZone">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="17 8 12 3 7 8" />
+            <line x1="12" y1="3" x2="12" y2="15" />
+        </svg>
+        <p class="drop-title">Drop your file here</p>
+        <p class="drop-hint">or click to browse — .txt only</p>
+    </div>
+
+    <div class="file-chip" id="fileChip" style="display:none">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+        </svg>
+        <span id="fileName"></span>
+        <button type="button" class="remove-btn" onclick="clearFile()" title="Remove">&#x2715;</button>
+    </div>
+
+    <div class="info-strip" id="infoStrip" style="display:none">
+        <div class="info-card">
+            <p class="info-label">File size</p>
+            <p class="info-val" id="fileSize">—</p>
+        </div>
+        <div class="info-card">
+            <p class="info-label">Estimated lines</p>
+            <p class="info-val" id="lineCount">—</p>
+        </div>
+        <div class="info-card">
+            <p class="info-label">Format</p>
+            <p class="info-val">TXT</p>
+        </div>
+    </div>
+
+    <form method="post" enctype="multipart/form-data" asp-action="Upload" id="uploadForm">
+        <input type="file" name="file" id="fileInput" accept=".txt" style="display:none" />
+        <button type="submit" class="parse-btn" id="parseBtn" disabled>
+            Parse numbers
+        </button>
+    </form>
+
+    <p class="format-hint">
+        Accepts: <code>+962</code> &nbsp;&middot;&nbsp; <code>00962</code> &nbsp;&middot;&nbsp;
+        <code>07x</code> &nbsp;&middot;&nbsp; 9-digit local format
+    </p>
+</div>
+
+@section Scripts {
+    <script>
+        const dropZone  = document.getElementById('dropZone');
+        const fileInput = document.getElementById('fileInput');
+        const fileChip  = document.getElementById('fileChip');
+        const infoStrip = document.getElementById('infoStrip');
+        const parseBtn  = document.getElementById('parseBtn');
+
+        dropZone.addEventListener('click', () => fileInput.click());
+        dropZone.addEventListener('dragover', e => { e.preventDefault(); dropZone.classList.add('drag-over'); });
+        dropZone.addEventListener('dragleave', () => dropZone.classList.remove('drag-over'));
+        dropZone.addEventListener('drop', e => {
+            e.preventDefault();
+            dropZone.classList.remove('drag-over');
+            const f = e.dataTransfer.files[0];
+            if (f) applyFile(f);
+        });
+        fileInput.addEventListener('change', () => { if (fileInput.files[0]) applyFile(fileInput.files[0]); });
+
+        function applyFile(f) {
+            if (!f.name.endsWith('.txt')) { alert('Please upload a .txt file.'); return; }
+            document.getElementById('fileName').textContent = f.name;
+            const s = f.size;
+            document.getElementById('fileSize').textContent =
+                s < 1024 ? s + ' B' : s < 1048576 ? Math.round(s / 1024) + ' KB' : (s / 1048576).toFixed(1) + ' MB';
+            const reader = new FileReader();
+            reader.onload = e => {
+                const lines = e.target.result.split(/\r?\n/).filter(l => l.trim()).length;
+                document.getElementById('lineCount').textContent = lines.toLocaleString();
+            };
+            reader.readAsText(f);
+            fileChip.style.display  = 'inline-flex';
+            infoStrip.style.display = 'flex';
+            parseBtn.disabled = false;
+        }
+
+        function clearFile() {
+            fileInput.value = '';
+            fileChip.style.display  = 'none';
+            infoStrip.style.display = 'none';
+            parseBtn.disabled = true;
+        }
+    </script>
+}

@@ -1,0 +1,33 @@
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\bin\Debug\net8.0\appsettings.json
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\bin\Debug\net8.0\Phone Number Parser.staticwebassets.runtime.json
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\bin\Debug\net8.0\Phone Number Parser.staticwebassets.endpoints.json
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\bin\Debug\net8.0\Phone Number Parser.exe
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\bin\Debug\net8.0\Phone Number Parser.deps.json
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\bin\Debug\net8.0\Phone Number Parser.runtimeconfig.json
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\bin\Debug\net8.0\Phone Number Parser.dll
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\bin\Debug\net8.0\Phone Number Parser.pdb
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\Phone Number Parser.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\Phone Number Parser.AssemblyInfoInputs.cache
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\Phone Number Parser.AssemblyInfo.cs
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\Phone Number Parser.csproj.CoreCompileInputs.cache
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\Phone Number Parser.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\Phone Number Parser.RazorAssemblyInfo.cache
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\Phone Number Parser.RazorAssemblyInfo.cs
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\scopedcss\bundle\Phone Number Parser.styles.css
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\scopedcss\projectbundle\Phone Number Parser.bundle.scp.css
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\Phone Number Parser.dll
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\refint\Phone Number Parser.dll
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\Phone Number Parser.pdb
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\Phone Number Parser.genruntimeconfig.cache
+C:\Users\QZ\source\repos\Phone Number Parser\Phone Number Parser\obj\Debug\net8.0\ref\Phone Number Parser.dll

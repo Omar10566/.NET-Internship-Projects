@@ -1,0 +1,12 @@
+﻿
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Phone_Parser_With_Threading_and_Async</RootNamespace>
+    <AssemblyName>Phone_Parser_With_Threading_and_Async</AssemblyName>
+  </PropertyGroup>
+</Project>
+ 

@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\QZ\\source\\repos\\Phone Number Parser\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{719B3E21-0D4C-48D2-B019-D23C442F85D4}|Phone Number Parser\\Phone Number Parser.csproj|c:\\users\\qz\\source\\repos\\phone number parser\\phone number parser\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{719B3E21-0D4C-48D2-B019-D23C442F85D4}|Phone Number Parser\\Phone Number Parser.csproj|solutionrelative:phone number parser\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719B3E21-0D4C-48D2-B019-D23C442F85D4}|Phone Number Parser\\Phone Number Parser.csproj|c:\\users\\qz\\source\\repos\\phone number parser\\phone number parser\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{719B3E21-0D4C-48D2-B019-D23C442F85D4}|Phone Number Parser\\Phone Number Parser.csproj|solutionrelative:phone number parser\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719B3E21-0D4C-48D2-B019-D23C442F85D4}|Phone Number Parser\\Phone Number Parser.csproj|c:\\users\\qz\\source\\repos\\phone number parser\\phone number parser\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{719B3E21-0D4C-48D2-B019-D23C442F85D4}|Phone Number Parser\\Phone Number Parser.csproj|solutionrelative:phone number parser\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719B3E21-0D4C-48D2-B019-D23C442F85D4}|Phone Number Parser\\Phone Number Parser.csproj|c:\\users\\qz\\source\\repos\\phone number parser\\phone number parser\\views\\home\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{719B3E21-0D4C-48D2-B019-D23C442F85D4}|Phone Number Parser\\Phone Number Parser.csproj|solutionrelative:phone number parser\\views\\home\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719B3E21-0D4C-48D2-B019-D23C442F85D4}|Phone Number Parser\\Phone Number Parser.csproj|c:\\users\\qz\\source\\repos\\phone number parser\\phone number parser\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{719B3E21-0D4C-48D2-B019-D23C442F85D4}|Phone Number Parser\\Phone Number Parser.csproj|solutionrelative:phone number parser\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719B3E21-0D4C-48D2-B019-D23C442F85D4}|Phone Number Parser\\Phone Number Parser.csproj|c:\\users\\qz\\source\\repos\\phone number parser\\phone number parser\\models\\phoneparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{719B3E21-0D4C-48D2-B019-D23C442F85D4}|Phone Number Parser\\Phone Number Parser.csproj|solutionrelative:phone number parser\\models\\phoneparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719B3E21-0D4C-48D2-B019-D23C442F85D4}|Phone Number Parser\\Phone Number Parser.csproj|c:\\users\\qz\\source\\repos\\phone number parser\\phone number parser\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{719B3E21-0D4C-48D2-B019-D23C442F85D4}|Phone Number Parser\\Phone Number Parser.csproj|solutionrelative:phone number parser\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\QZ\\source\\repos\\Phone Number Parser\\Phone Number Parser\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Phone Number Parser\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\QZ\\source\\repos\\Phone Number Parser\\Phone Number Parser\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Phone Number Parser\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAIwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T13:56:14.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\QZ\\source\\repos\\Phone Number Parser\\Phone Number Parser\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Phone Number Parser\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\QZ\\source\\repos\\Phone Number Parser\\Phone Number Parser\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Phone Number Parser\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T13:52:11.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PhoneParser.cs",
+              "DocumentMoniker": "C:\\Users\\QZ\\source\\repos\\Phone Number Parser\\Phone Number Parser\\Models\\PhoneParser.cs",
+              "RelativeDocumentMoniker": "Phone Number Parser\\Models\\PhoneParser.cs",
+              "ToolTip": "C:\\Users\\QZ\\source\\repos\\Phone Number Parser\\Phone Number Parser\\Models\\PhoneParser.cs",
+              "RelativeToolTip": "Phone Number Parser\\Models\\PhoneParser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T13:50:22.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\QZ\\source\\repos\\Phone Number Parser\\Phone Number Parser\\Program.cs",
+              "RelativeDocumentMoniker": "Phone Number Parser\\Program.cs",
+              "ToolTip": "C:\\Users\\QZ\\source\\repos\\Phone Number Parser\\Phone Number Parser\\Program.cs",
+              "RelativeToolTip": "Phone Number Parser\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T13:49:56.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Result.cshtml",
+              "DocumentMoniker": "C:\\Users\\QZ\\source\\repos\\Phone Number Parser\\Phone Number Parser\\Views\\Home\\Result.cshtml",
+              "RelativeDocumentMoniker": "Phone Number Parser\\Views\\Home\\Result.cshtml",
+              "ToolTip": "C:\\Users\\QZ\\source\\repos\\Phone Number Parser\\Phone Number Parser\\Views\\Home\\Result.cshtml",
+              "RelativeToolTip": "Phone Number Parser\\Views\\Home\\Result.cshtml",
+              "ViewState": "AgIAALsAAAAAAAAAAAAswNcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T13:49:44.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\QZ\\source\\repos\\Phone Number Parser\\Phone Number Parser\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Phone Number Parser\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\QZ\\source\\repos\\Phone Number Parser\\Phone Number Parser\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Phone Number Parser\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAANMAAAAAAAAAAAAswO8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T13:49:06.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\QZ\\source\\repos\\Phone Number Parser\\Phone Number Parser\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Phone Number Parser\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\QZ\\source\\repos\\Phone Number Parser\\Phone Number Parser\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Phone Number Parser\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T13:48:37.615Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

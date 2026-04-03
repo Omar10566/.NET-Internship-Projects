@@ -1,0 +1,14 @@
+C:\Users\QZ\source\repos\Phone Parser With Threading and Async\Phone Parser With Threading and Async\bin\Debug\net8.0\Phone_Parser_With_Threading_and_Async.exe
+C:\Users\QZ\source\repos\Phone Parser With Threading and Async\Phone Parser With Threading and Async\bin\Debug\net8.0\Phone_Parser_With_Threading_and_Async.deps.json
+C:\Users\QZ\source\repos\Phone Parser With Threading and Async\Phone Parser With Threading and Async\bin\Debug\net8.0\Phone_Parser_With_Threading_and_Async.runtimeconfig.json
+C:\Users\QZ\source\repos\Phone Parser With Threading and Async\Phone Parser With Threading and Async\bin\Debug\net8.0\Phone_Parser_With_Threading_and_Async.dll
+C:\Users\QZ\source\repos\Phone Parser With Threading and Async\Phone Parser With Threading and Async\bin\Debug\net8.0\Phone_Parser_With_Threading_and_Async.pdb
+C:\Users\QZ\source\repos\Phone Parser With Threading and Async\Phone Parser With Threading and Async\obj\Debug\net8.0\Phone Parser With Threading and Async.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\QZ\source\repos\Phone Parser With Threading and Async\Phone Parser With Threading and Async\obj\Debug\net8.0\Phone Parser With Threading and Async.AssemblyInfoInputs.cache
+C:\Users\QZ\source\repos\Phone Parser With Threading and Async\Phone Parser With Threading and Async\obj\Debug\net8.0\Phone Parser With Threading and Async.AssemblyInfo.cs
+C:\Users\QZ\source\repos\Phone Parser With Threading and Async\Phone Parser With Threading and Async\obj\Debug\net8.0\Phone Parser With Threading and Async.csproj.CoreCompileInputs.cache
+C:\Users\QZ\source\repos\Phone Parser With Threading and Async\Phone Parser With Threading and Async\obj\Debug\net8.0\Phone_Parser_With_Threading_and_Async.dll
+C:\Users\QZ\source\repos\Phone Parser With Threading and Async\Phone Parser With Threading and Async\obj\Debug\net8.0\refint\Phone_Parser_With_Threading_and_Async.dll
+C:\Users\QZ\source\repos\Phone Parser With Threading and Async\Phone Parser With Threading and Async\obj\Debug\net8.0\Phone_Parser_With_Threading_and_Async.pdb
+C:\Users\QZ\source\repos\Phone Parser With Threading and Async\Phone Parser With Threading and Async\obj\Debug\net8.0\Phone Parser With Threading and Async.genruntimeconfig.cache
+C:\Users\QZ\source\repos\Phone Parser With Threading and Async\Phone Parser With Threading and Async\obj\Debug\net8.0\ref\Phone_Parser_With_Threading_and_Async.dll

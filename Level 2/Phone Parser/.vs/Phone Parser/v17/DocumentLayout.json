@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\QZ\\source\\repos\\Phone Parser\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E684CD1-D69F-4B9F-A46C-CE7E8F892330}|Phone Parser\\Phone Parser.csproj|c:\\users\\qz\\source\\repos\\phone parser\\phone parser\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E684CD1-D69F-4B9F-A46C-CE7E8F892330}|Phone Parser\\Phone Parser.csproj|solutionrelative:phone parser\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E684CD1-D69F-4B9F-A46C-CE7E8F892330}|Phone Parser\\Phone Parser.csproj|c:\\users\\qz\\source\\repos\\phone parser\\phone parser\\phoneparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E684CD1-D69F-4B9F-A46C-CE7E8F892330}|Phone Parser\\Phone Parser.csproj|solutionrelative:phone parser\\phoneparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E684CD1-D69F-4B9F-A46C-CE7E8F892330}|Phone Parser\\Phone Parser.csproj|c:\\users\\qz\\source\\repos\\phone parser\\phone parser\\output.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1E684CD1-D69F-4B9F-A46C-CE7E8F892330}|Phone Parser\\Phone Parser.csproj|solutionrelative:phone parser\\output.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E684CD1-D69F-4B9F-A46C-CE7E8F892330}|Phone Parser\\Phone Parser.csproj|c:\\users\\qz\\source\\repos\\phone parser\\phone parser\\input.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1E684CD1-D69F-4B9F-A46C-CE7E8F892330}|Phone Parser\\Phone Parser.csproj|solutionrelative:phone parser\\input.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "output.txt",
+              "DocumentMoniker": "C:\\Users\\QZ\\source\\repos\\Phone Parser\\Phone Parser\\output.txt",
+              "RelativeDocumentMoniker": "Phone Parser\\output.txt",
+              "ToolTip": "C:\\Users\\QZ\\source\\repos\\Phone Parser\\Phone Parser\\output.txt",
+              "RelativeToolTip": "Phone Parser\\output.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-03T13:46:30.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "input.txt",
+              "DocumentMoniker": "C:\\Users\\QZ\\source\\repos\\Phone Parser\\Phone Parser\\input.txt",
+              "RelativeDocumentMoniker": "Phone Parser\\input.txt",
+              "ToolTip": "C:\\Users\\QZ\\source\\repos\\Phone Parser\\Phone Parser\\input.txt",
+              "RelativeToolTip": "Phone Parser\\input.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-03T13:44:58.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PhoneParser.cs",
+              "DocumentMoniker": "C:\\Users\\QZ\\source\\repos\\Phone Parser\\Phone Parser\\PhoneParser.cs",
+              "RelativeDocumentMoniker": "Phone Parser\\PhoneParser.cs",
+              "ToolTip": "C:\\Users\\QZ\\source\\repos\\Phone Parser\\Phone Parser\\PhoneParser.cs",
+              "RelativeToolTip": "Phone Parser\\PhoneParser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T13:43:52.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\QZ\\source\\repos\\Phone Parser\\Phone Parser\\Program.cs",
+              "RelativeDocumentMoniker": "Phone Parser\\Program.cs",
+              "ToolTip": "C:\\Users\\QZ\\source\\repos\\Phone Parser\\Phone Parser\\Program.cs",
+              "RelativeToolTip": "Phone Parser\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T13:43:41.052Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

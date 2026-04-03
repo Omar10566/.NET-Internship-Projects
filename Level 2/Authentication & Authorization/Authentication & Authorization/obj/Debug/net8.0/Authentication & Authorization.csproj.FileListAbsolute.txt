@@ -1,0 +1,45 @@
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\appsettings.json
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Authentication & Authorization.staticwebassets.endpoints.json
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Authentication & Authorization.exe
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Authentication & Authorization.deps.json
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Authentication & Authorization.runtimeconfig.json
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Authentication & Authorization.dll
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Authentication & Authorization.pdb
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.Google.dll
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.MicrosoftAccount.dll
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\Authentication & Authorization.csproj.AssemblyReference.cache
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\Authentication & Authorization.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\Authentication & Authorization.AssemblyInfoInputs.cache
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\Authentication & Authorization.AssemblyInfo.cs
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\Authentication & Authorization.csproj.CoreCompileInputs.cache
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\Authentication & Authorization.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\Authentication & Authorization.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\scopedcss\bundle\Authentication & Authorization.styles.css
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\Authenti.F611754B.Up2Date
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\Authentication & Authorization.dll
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\refint\Authentication & Authorization.dll
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\Authentication & Authorization.pdb
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\Authentication & Authorization.genruntimeconfig.cache
+C:\Users\QZ\source\repos\Authentication & Authorization\Authentication & Authorization\obj\Debug\net8.0\ref\Authentication & Authorization.dll

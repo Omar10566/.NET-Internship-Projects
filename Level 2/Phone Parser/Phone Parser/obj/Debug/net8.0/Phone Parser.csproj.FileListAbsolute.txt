@@ -1,0 +1,28 @@
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\bin\Debug\net8.0\appsettings.json
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\bin\Debug\net8.0\Phone Parser.staticwebassets.endpoints.json
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\bin\Debug\net8.0\Phone Parser.exe
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\bin\Debug\net8.0\Phone Parser.deps.json
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\bin\Debug\net8.0\Phone Parser.runtimeconfig.json
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\bin\Debug\net8.0\Phone Parser.dll
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\bin\Debug\net8.0\Phone Parser.pdb
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\Phone Parser.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\Phone Parser.AssemblyInfoInputs.cache
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\Phone Parser.AssemblyInfo.cs
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\Phone Parser.csproj.CoreCompileInputs.cache
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\Phone Parser.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\scopedcss\bundle\Phone Parser.styles.css
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\Phone Parser.dll
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\refint\Phone Parser.dll
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\Phone Parser.pdb
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\Phone Parser.genruntimeconfig.cache
+C:\Users\QZ\source\repos\Phone Parser\Phone Parser\obj\Debug\net8.0\ref\Phone Parser.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Phone_Parser_With_Threading_and_Async/1.0.0": {
+        "runtime": {
+          "Phone_Parser_With_Threading_and_Async.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Phone_Parser_With_Threading_and_Async/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
